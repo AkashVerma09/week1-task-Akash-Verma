@@ -79,6 +79,7 @@ Example Run:
 pgsql
 
 Contact Book:
+<br>
 1. Add Contact
 <br>
 2. Search Contact
@@ -91,6 +92,7 @@ Contact Book:
 <br>
 6. Exit
 <br>
+<br>
 Choose an option: 1
 <br>
 Enter name: Rahul
@@ -99,12 +101,14 @@ Enter phone: 9876543210
 <br>
 Enter email: rahul@email.com
 <br>
+
 Contact added successfully!
 <br>
+
 Results:
 
 Successfully tested adding, searching, updating, and deleting contacts.
-
+<br>
 Error handling works when invalid input is entered.
-
+<br>
 Contacts remain available until program is closed.
