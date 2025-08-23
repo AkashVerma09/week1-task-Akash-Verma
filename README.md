@@ -21,18 +21,11 @@ Exit Program: Close the application safely.
 Contacts are stored in a Python dictionary with the name as the key.
 Each contact contains another dictionary holding "phone" and "email".
 
-python
-contacts = {
-    "Alice": {"phone": "1234567890", "email": "alice@example.com"},
-    "Bob": {"phone": "9876543210", "email": "bob@example.com"}
-}
-
 2. Menu-Driven Program
 A menu loop (while True) keeps the program running until the user chooses Exit.
-
 Options are handled with if / elif / else to call the correct function.
 
-📌 3. Functions for Modularity
+3. Functions for Modularity
 Each action is handled by a separate function:
 
 add_contact() → Adds a new entry.
@@ -47,7 +40,7 @@ show_all_contacts() → Displays all saved contacts.
 
 This improves readability and reusability.
 
-📌 4. Input Handling and Validation
+4. Input Handling and Validation
 User input is taken using input().
 
 Extra spaces are removed with .strip().
@@ -56,7 +49,7 @@ Invalid entries are handled using try/except, ensuring the application won’t c
 
 Example: Handling non-numeric menu input with a ValueError exception.
 
-📌 5. Defensive Programming
+5. Defensive Programming
 Prevents duplicate entries when adding contacts.
 
 Prevents updates or deletions of non-existent contacts.
@@ -72,9 +65,27 @@ bash
 python contact_book.py
 Follow the on-screen instructions to interact with the Contact Book.
 
-📖 Example Usage
-text
-==== Contact Book ====
+Assumptions:
+- Contact names are unique (used as dictionary keys).
+- If a name already exists, a new one cannot be added.
+- Phone numbers and emails are stored as strings (no validation enforced).
+
+How to Run:
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/your-username/week1-task-yourname.git
+   cd week1-task-yourname
+   
+Run the program:
+
+bash
+Copy
+Edit
+python contact_book.py
+
+Example Run:
+
+Contact Book:
 1. Add Contact
 2. Search Contact
 3. Update Contact
@@ -82,17 +93,12 @@ text
 5. Show All Contacts
 6. Exit
 Choose an option: 1
-Enter name: Alice
-Enter phone: 12345
-Enter email: alice@example.com
-✅ Contact added successfully!
-💡 Learning Outcomes
-By building this project, you will practice:
+Enter name: Rahul
+Enter phone: 9876543210
+Enter email: rahul@email.com
+Contact added successfully!
 
-Core Python concepts (loops, conditionals, functions).
-
-Data structures (dictionary operations).
-
-Exception handling for safer programs.
-
-Menu-driven CLI applications for better user interaction
+Results:
+Successfully tested adding, searching, updating, and deleting contacts.
+Error handling works when invalid input is entered.
+Contacts remain available until program is closed.
