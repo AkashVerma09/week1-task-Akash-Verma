@@ -15,7 +15,7 @@ Show All Contacts: Display all contacts with their details.
 
 Exit Program: Close the application safely.
 
-🛠 Key Concepts Demonstrated
+✨ Key Concepts Demonstrated
 
 1. Dictionary as Data Store
 Contacts are stored in a Python dictionary with the name as the key.
@@ -56,12 +56,12 @@ Prevents updates or deletions of non-existent contacts.
 
 Ensures blank inputs don’t overwrite existing values during updates.
 
-Assumptions:
+🛠️ Assumptions:
 - Contact names are unique (used as dictionary keys).
 - If a name already exists, a new one cannot be added.
 - Phone numbers and emails are stored as strings (no validation enforced).
 
-How to Run:
+🚀 How to Run:
 1. Clone this repository:
    ```bash
    
@@ -79,9 +79,10 @@ Example Run:
 pgsql
 
 Contact Book:
+
 <br>
 1. Add Contact
-
+<br>
 2. Search Contact
 <br>
 3. Update Contact
