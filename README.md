@@ -80,27 +80,27 @@ pgsql
 
 Contact Book:
 1. Add Contact
-
+<br>
 2. Search Contact
-
+<br>
 3. Update Contact
-
+<br>
 4. Delete Contact
-
+<br>
 5. Show All Contacts
-
+<br>
 6. Exit
-
+<br>
 Choose an option: 1
-
+<br>
 Enter name: Rahul
-
+<br>
 Enter phone: 9876543210
-
+<br>
 Enter email: rahul@email.com
-
+<br>
 Contact added successfully!
-
+<br>
 Results:
 
 Successfully tested adding, searching, updating, and deleting contacts.
