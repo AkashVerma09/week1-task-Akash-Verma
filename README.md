@@ -56,15 +56,6 @@ Prevents updates or deletions of non-existent contacts.
 
 Ensures blank inputs don’t overwrite existing values during updates.
 
-▶️ How to Run
-Save the code to a file, e.g., contact_book.py.
-
-Run the application with:
-
-bash
-python contact_book.py
-Follow the on-screen instructions to interact with the Contact Book.
-
 Assumptions:
 - Contact names are unique (used as dictionary keys).
 - If a name already exists, a new one cannot be added.
@@ -73,8 +64,8 @@ Assumptions:
 How to Run:
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/week1-task-yourname.git
-   cd week1-task-yourname
+   git clone https://github.com/your-username/week1-task-Akash-Verma.git
+   cd week1-task-Akash-Verma
    
 Run the program:
 
