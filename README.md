@@ -65,14 +65,17 @@ Ensures blank inputs don’t overwrite existing values during updates.
 1. Clone this repository:
    ```bash
    
-   git clone https://github.com/your-username/week1-task-Akash-Verma.git
+   git clone https://github.com/AkashVerma09/week1-task-Akash-Verma.git
+
+2. Go inside the folder:
+   ```bash
+
    cd week1-task-Akash-Verma
-   
-Run the program:
 
-bash
+3. Run the program:
+   ```bash
 
-python contact_book.py
+   python contact_book.py
 
 Example Run:
 
