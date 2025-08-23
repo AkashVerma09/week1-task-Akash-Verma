@@ -4,13 +4,19 @@ A simple Python command-line application to manage contacts. It allows users to 
 
 Features - 
 Add Contact: Store a new contact with name, phone, and email.
+
 Search Contact: Find a contact by name.
+
 Update Contact: Modify phone and/or email of an existing contact.
+
 Delete Contact: Remove a contact by name.
+
 Show All Contacts: Display all contacts with their details.
+
 Exit Program: Close the application safely.
 
 🛠 Key Concepts Demonstrated
+
 1. Dictionary as Data Store
 Contacts are stored in a Python dictionary with the name as the key.
 Each contact contains another dictionary holding "phone" and "email".
