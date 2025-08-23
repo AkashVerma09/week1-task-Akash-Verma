@@ -62,19 +62,21 @@ Assumptions:
 - Phone numbers and emails are stored as strings (no validation enforced).
 
 How to Run:
-Clone this repository:
+1. Clone this repository:
    ```bash
+   
    git clone https://github.com/your-username/week1-task-Akash-Verma.git
    cd week1-task-Akash-Verma
    
 Run the program:
 
 bash
-Copy
-Edit
+
 python contact_book.py
 
 Example Run:
+
+pgsql
 
 Contact Book:
 1. Add Contact
