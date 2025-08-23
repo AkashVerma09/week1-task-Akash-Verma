@@ -78,18 +78,31 @@ Example Run:
 
 Contact Book:
 1. Add Contact
+
 2. Search Contact
+
 3. Update Contact
+
 4. Delete Contact
+
 5. Show All Contacts
+
 6. Exit
+
 Choose an option: 1
+
 Enter name: Rahul
+
 Enter phone: 9876543210
+
 Enter email: rahul@email.com
+
 Contact added successfully!
 
 Results:
+
 Successfully tested adding, searching, updating, and deleting contacts.
+
 Error handling works when invalid input is entered.
+
 Contacts remain available until program is closed.
