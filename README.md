@@ -78,7 +78,7 @@ Ensures blank inputs don’t overwrite existing values during updates.
    python contact_book.py
 
 Example Run:
-
+`
 Contact Book:
 
 <br>
@@ -92,10 +92,10 @@ Contact Book:
 <br>
 5. Show All Contacts
 <br>
-6. Exit
+6. Exit`
 <br>
 <br>
-Choose an option: 1
+`Choose an option: 1
 <br>
 Enter name: Rahul
 <br>
@@ -104,7 +104,7 @@ Enter phone: 9876543210
 Enter email: rahul@email.com
 <br>
 
-Contact added successfully!
+Contact added successfully!`
 <br>
 
 Results:
