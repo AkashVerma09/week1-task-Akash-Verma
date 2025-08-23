@@ -79,8 +79,6 @@ Ensures blank inputs don’t overwrite existing values during updates.
 
 Example Run:
 
-pgsql
-
 Contact Book:
 
 <br>
